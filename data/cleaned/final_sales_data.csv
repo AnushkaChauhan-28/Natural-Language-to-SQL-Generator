@@ -1,0 +1,201 @@
+order_id,customer_id,product_id,quantity,order_date,customer_name,city,age,product_name,category,price,payment_id,amount,payment_method
+1,38,104,1,2025-07-01,Customer_38,Gurgaon,38,Keyboard,Electronics,1500,1,14324,Credit Card
+2,25,109,2,2025-07-08,Customer_25,Pune,41,Watch,Accessories,3500,2,7547,Net Banking
+3,15,110,3,2025-07-12,Customer_15,Gurgaon,48,Bag,Accessories,2200,3,2645,Net Banking
+4,8,106,1,2025-07-17,Customer_8,Gurgaon,39,Shoes,Fashion,2500,4,46864,Credit Card
+5,25,108,5,2025-07-06,Customer_25,Pune,41,Jeans,Fashion,1800,5,26763,Credit Card
+6,13,106,1,2025-07-16,Customer_13,Noida,48,Shoes,Fashion,2500,6,21908,UPI
+7,11,101,5,2025-07-03,Customer_11,Pune,46,Laptop,Electronics,50000,7,13769,UPI
+8,34,107,3,2025-07-22,Customer_34,Noida,25,T-Shirt,Fashion,800,8,37000,Debit Card
+9,6,101,3,2025-07-06,Customer_6,Mumbai,43,Laptop,Electronics,50000,9,21695,Credit Card
+10,29,104,2,2025-07-24,Customer_29,Noida,38,Keyboard,Electronics,1500,10,15324,Credit Card
+11,25,103,4,2025-07-10,Customer_25,Pune,41,Headphones,Electronics,3000,11,47635,UPI
+12,11,105,3,2025-07-25,Customer_11,Pune,46,Mouse,Electronics,800,12,27545,UPI
+13,4,102,2,2025-07-06,Customer_4,Mumbai,26,Phone,Electronics,25000,13,35619,Credit Card
+14,22,106,3,2025-07-25,Customer_22,Noida,40,Shoes,Fashion,2500,14,47781,UPI
+15,21,106,5,2025-07-21,Customer_21,Gurgaon,30,Shoes,Fashion,2500,15,7575,Debit Card
+16,32,110,4,2025-07-03,Customer_32,Mumbai,43,Bag,Accessories,2200,16,6075,UPI
+17,7,104,1,2025-07-07,Customer_7,Delhi,24,Keyboard,Electronics,1500,17,16010,Debit Card
+18,13,107,1,2025-07-24,Customer_13,Noida,48,T-Shirt,Fashion,800,18,15730,UPI
+19,27,104,5,2025-07-13,Customer_27,Noida,36,Keyboard,Electronics,1500,19,13947,Debit Card
+20,5,105,2,2025-07-12,Customer_5,Noida,37,Mouse,Electronics,800,20,43656,Debit Card
+21,23,110,4,2025-07-04,Customer_23,Pune,22,Bag,Accessories,2200,21,37854,Debit Card
+22,2,102,3,2025-07-04,Customer_2,Mumbai,42,Phone,Electronics,25000,22,4734,Net Banking
+23,28,104,5,2025-07-13,Customer_28,Noida,43,Keyboard,Electronics,1500,23,43480,Credit Card
+24,41,108,1,2025-07-24,Customer_41,Delhi,32,Jeans,Fashion,1800,24,8861,Credit Card
+25,43,106,4,2025-07-02,Customer_43,Gurgaon,32,Shoes,Fashion,2500,25,3625,Credit Card
+26,38,105,2,2025-07-10,Customer_38,Gurgaon,38,Mouse,Electronics,800,26,27990,Credit Card
+27,8,104,5,2025-07-19,Customer_8,Gurgaon,39,Keyboard,Electronics,1500,27,9406,UPI
+28,2,106,2,2025-07-24,Customer_2,Mumbai,42,Shoes,Fashion,2500,28,22585,Net Banking
+29,44,106,2,2025-07-11,Customer_44,Noida,27,Shoes,Fashion,2500,29,8128,Credit Card
+30,30,106,1,2025-07-09,Customer_30,Noida,37,Shoes,Fashion,2500,30,29729,UPI
+31,47,102,4,2025-07-12,Customer_47,Pune,19,Phone,Electronics,25000,31,25172,Debit Card
+32,29,107,1,2025-07-05,Customer_29,Noida,38,T-Shirt,Fashion,800,32,12664,Net Banking
+33,19,110,2,2025-07-14,Customer_19,Mumbai,20,Bag,Accessories,2200,33,3193,UPI
+34,9,110,3,2025-07-26,Customer_9,Noida,38,Bag,Accessories,2200,34,32590,UPI
+35,34,110,4,2025-07-02,Customer_34,Noida,25,Bag,Accessories,2200,35,17826,Debit Card
+36,47,103,2,2025-07-03,Customer_47,Pune,19,Headphones,Electronics,3000,36,41108,Net Banking
+37,31,109,2,2025-07-16,Customer_31,Gurgaon,28,Watch,Accessories,3500,37,15508,Credit Card
+38,23,102,1,2025-07-16,Customer_23,Pune,22,Phone,Electronics,25000,38,24332,Debit Card
+39,19,106,2,2025-07-11,Customer_19,Mumbai,20,Shoes,Fashion,2500,39,37807,Debit Card
+40,10,103,2,2025-07-07,Customer_10,Delhi,22,Headphones,Electronics,3000,40,26561,UPI
+41,32,105,2,2025-07-12,Customer_32,Mumbai,43,Mouse,Electronics,800,41,31523,Debit Card
+42,8,102,2,2025-07-11,Customer_8,Gurgaon,39,Phone,Electronics,25000,42,21099,Credit Card
+43,3,107,5,2025-07-20,Customer_3,Mumbai,37,T-Shirt,Fashion,800,43,20519,UPI
+44,6,102,5,2025-07-09,Customer_6,Mumbai,43,Phone,Electronics,25000,44,900,Net Banking
+45,39,106,3,2025-07-26,Customer_39,Noida,42,Shoes,Fashion,2500,45,13103,UPI
+46,29,105,5,2025-07-12,Customer_29,Noida,38,Mouse,Electronics,800,46,16011,UPI
+47,50,110,1,2025-07-16,Customer_50,Delhi,36,Bag,Accessories,2200,47,2913,UPI
+48,42,109,5,2025-07-10,Customer_42,Pune,37,Watch,Accessories,3500,48,31239,Debit Card
+49,21,102,5,2025-07-17,Customer_21,Gurgaon,30,Phone,Electronics,25000,49,7352,Credit Card
+50,3,106,3,2025-07-09,Customer_3,Mumbai,37,Shoes,Fashion,2500,50,36366,Credit Card
+51,25,108,1,2025-07-25,Customer_25,Pune,41,Jeans,Fashion,1800,51,35925,Credit Card
+52,11,109,4,2025-07-28,Customer_11,Pune,46,Watch,Accessories,3500,52,2089,Net Banking
+53,18,101,5,2025-07-06,Customer_18,Mumbai,18,Laptop,Electronics,50000,53,28994,Debit Card
+54,24,106,5,2025-07-14,Customer_24,Pune,23,Shoes,Fashion,2500,54,26965,UPI
+55,49,101,5,2025-07-15,Customer_49,Noida,35,Laptop,Electronics,50000,55,45689,UPI
+56,28,101,2,2025-07-12,Customer_28,Noida,43,Laptop,Electronics,50000,56,37248,Net Banking
+57,47,105,5,2025-07-16,Customer_47,Pune,19,Mouse,Electronics,800,57,48171,Net Banking
+58,50,102,5,2025-07-03,Customer_50,Delhi,36,Phone,Electronics,25000,58,1949,Credit Card
+59,26,106,2,2025-07-28,Customer_26,Noida,27,Shoes,Fashion,2500,59,4984,Debit Card
+60,5,103,1,2025-07-20,Customer_5,Noida,37,Headphones,Electronics,3000,60,42871,UPI
+61,41,109,2,2025-07-07,Customer_41,Delhi,32,Watch,Accessories,3500,61,6494,Net Banking
+62,17,105,4,2025-07-12,Customer_17,Delhi,21,Mouse,Electronics,800,62,29814,UPI
+63,30,110,5,2025-07-19,Customer_30,Noida,37,Bag,Accessories,2200,63,11803,Debit Card
+64,24,106,4,2025-07-11,Customer_24,Pune,23,Shoes,Fashion,2500,64,29136,UPI
+65,31,106,4,2025-07-15,Customer_31,Gurgaon,28,Shoes,Fashion,2500,65,1546,UPI
+66,21,102,1,2025-07-26,Customer_21,Gurgaon,30,Phone,Electronics,25000,66,46546,UPI
+67,24,103,5,2025-07-24,Customer_24,Pune,23,Headphones,Electronics,3000,67,34002,UPI
+68,19,105,4,2025-07-04,Customer_19,Mumbai,20,Mouse,Electronics,800,68,49122,Debit Card
+69,27,107,5,2025-07-03,Customer_27,Noida,36,T-Shirt,Fashion,800,69,43795,Net Banking
+70,39,101,2,2025-07-08,Customer_39,Noida,42,Laptop,Electronics,50000,70,10084,Credit Card
+71,15,105,5,2025-07-11,Customer_15,Gurgaon,48,Mouse,Electronics,800,71,12234,Credit Card
+72,36,106,4,2025-07-12,Customer_36,Gurgaon,44,Shoes,Fashion,2500,72,48582,Debit Card
+73,17,110,2,2025-07-08,Customer_17,Delhi,21,Bag,Accessories,2200,73,18223,Net Banking
+74,22,107,1,2025-07-08,Customer_22,Noida,40,T-Shirt,Fashion,800,74,4971,Credit Card
+75,43,103,4,2025-07-23,Customer_43,Gurgaon,32,Headphones,Electronics,3000,75,48332,UPI
+76,20,107,1,2025-07-23,Customer_20,Delhi,38,T-Shirt,Fashion,800,76,3544,Net Banking
+77,28,108,4,2025-07-14,Customer_28,Noida,43,Jeans,Fashion,1800,77,3625,Net Banking
+78,37,108,5,2025-07-06,Customer_37,Mumbai,42,Jeans,Fashion,1800,78,5259,Credit Card
+79,25,110,2,2025-07-27,Customer_25,Pune,41,Bag,Accessories,2200,79,32900,UPI
+80,13,109,5,2025-07-23,Customer_13,Noida,48,Watch,Accessories,3500,80,7749,Debit Card
+81,23,105,1,2025-07-07,Customer_23,Pune,22,Mouse,Electronics,800,81,16424,Credit Card
+82,1,108,1,2025-07-03,Customer_1,Pune,39,Jeans,Fashion,1800,82,26144,Net Banking
+83,22,108,4,2025-07-01,Customer_22,Noida,40,Jeans,Fashion,1800,83,24132,Credit Card
+84,23,109,2,2025-07-04,Customer_23,Pune,22,Watch,Accessories,3500,84,40605,UPI
+85,25,108,4,2025-07-16,Customer_25,Pune,41,Jeans,Fashion,1800,85,46898,Debit Card
+86,49,104,4,2025-07-18,Customer_49,Noida,35,Keyboard,Electronics,1500,86,5432,UPI
+87,25,107,3,2025-07-19,Customer_25,Pune,41,T-Shirt,Fashion,800,87,29921,UPI
+88,40,107,1,2025-07-25,Customer_40,Delhi,22,T-Shirt,Fashion,800,88,46599,Credit Card
+89,32,101,5,2025-07-19,Customer_32,Mumbai,43,Laptop,Electronics,50000,89,23054,UPI
+90,29,104,3,2025-07-12,Customer_29,Noida,38,Keyboard,Electronics,1500,90,12736,Credit Card
+91,50,107,5,2025-07-05,Customer_50,Delhi,36,T-Shirt,Fashion,800,91,27127,Credit Card
+92,6,108,4,2025-07-10,Customer_6,Mumbai,43,Jeans,Fashion,1800,92,47541,Credit Card
+93,35,108,2,2025-07-12,Customer_35,Pune,33,Jeans,Fashion,1800,93,19408,Debit Card
+94,47,103,5,2025-07-17,Customer_47,Pune,19,Headphones,Electronics,3000,94,12084,Net Banking
+95,28,105,5,2025-07-22,Customer_28,Noida,43,Mouse,Electronics,800,95,4689,Debit Card
+96,40,109,1,2025-07-16,Customer_40,Delhi,22,Watch,Accessories,3500,96,5020,Net Banking
+97,17,103,4,2025-07-04,Customer_17,Delhi,21,Headphones,Electronics,3000,97,49543,Credit Card
+98,20,101,3,2025-07-02,Customer_20,Delhi,38,Laptop,Electronics,50000,98,5868,Net Banking
+99,13,108,3,2025-07-21,Customer_13,Noida,48,Jeans,Fashion,1800,99,45974,Net Banking
+100,36,104,5,2025-07-13,Customer_36,Gurgaon,44,Keyboard,Electronics,1500,100,13380,Net Banking
+101,10,105,3,2025-07-13,Customer_10,Delhi,22,Mouse,Electronics,800,101,33890,Net Banking
+102,39,107,1,2025-07-28,Customer_39,Noida,42,T-Shirt,Fashion,800,102,15288,Net Banking
+103,28,106,5,2025-07-21,Customer_28,Noida,43,Shoes,Fashion,2500,103,27039,Credit Card
+104,28,108,1,2025-07-22,Customer_28,Noida,43,Jeans,Fashion,1800,104,34651,Debit Card
+105,48,110,2,2025-07-28,Customer_48,Noida,33,Bag,Accessories,2200,105,28299,UPI
+106,17,104,1,2025-07-12,Customer_17,Delhi,21,Keyboard,Electronics,1500,106,19709,UPI
+107,20,109,1,2025-07-03,Customer_20,Delhi,38,Watch,Accessories,3500,107,26813,Credit Card
+108,18,103,1,2025-07-23,Customer_18,Mumbai,18,Headphones,Electronics,3000,108,37602,Debit Card
+109,21,107,2,2025-07-04,Customer_21,Gurgaon,30,T-Shirt,Fashion,800,109,17347,Net Banking
+110,1,108,5,2025-07-26,Customer_1,Pune,39,Jeans,Fashion,1800,110,937,Credit Card
+111,41,101,1,2025-07-17,Customer_41,Delhi,32,Laptop,Electronics,50000,111,45681,UPI
+112,19,102,3,2025-07-03,Customer_19,Mumbai,20,Phone,Electronics,25000,112,21789,UPI
+113,6,104,1,2025-07-07,Customer_6,Mumbai,43,Keyboard,Electronics,1500,113,1553,Net Banking
+114,9,108,4,2025-07-12,Customer_9,Noida,38,Jeans,Fashion,1800,114,21821,Credit Card
+115,6,108,5,2025-07-17,Customer_6,Mumbai,43,Jeans,Fashion,1800,115,1451,UPI
+116,17,108,1,2025-07-14,Customer_17,Delhi,21,Jeans,Fashion,1800,116,29187,Net Banking
+117,45,101,3,2025-07-03,Customer_45,Gurgaon,41,Laptop,Electronics,50000,117,5695,Debit Card
+118,23,106,4,2025-07-15,Customer_23,Pune,22,Shoes,Fashion,2500,118,33734,Net Banking
+119,44,103,1,2025-07-03,Customer_44,Noida,27,Headphones,Electronics,3000,119,22437,Credit Card
+120,18,106,5,2025-07-27,Customer_18,Mumbai,18,Shoes,Fashion,2500,120,18710,Debit Card
+121,33,102,4,2025-07-18,Customer_33,Pune,39,Phone,Electronics,25000,121,44918,Debit Card
+122,21,103,3,2025-07-25,Customer_21,Gurgaon,30,Headphones,Electronics,3000,122,41627,Debit Card
+123,39,108,4,2025-07-27,Customer_39,Noida,42,Jeans,Fashion,1800,123,680,Credit Card
+124,6,109,2,2025-07-20,Customer_6,Mumbai,43,Watch,Accessories,3500,124,24459,Debit Card
+125,17,106,1,2025-07-20,Customer_17,Delhi,21,Shoes,Fashion,2500,125,13262,Credit Card
+126,25,106,4,2025-07-21,Customer_25,Pune,41,Shoes,Fashion,2500,126,20807,UPI
+127,15,107,4,2025-07-11,Customer_15,Gurgaon,48,T-Shirt,Fashion,800,127,19107,Net Banking
+128,48,107,4,2025-07-22,Customer_48,Noida,33,T-Shirt,Fashion,800,128,16782,Net Banking
+129,18,101,4,2025-07-28,Customer_18,Mumbai,18,Laptop,Electronics,50000,129,37098,Net Banking
+130,36,110,1,2025-07-10,Customer_36,Gurgaon,44,Bag,Accessories,2200,130,39020,Debit Card
+131,11,103,3,2025-07-11,Customer_11,Pune,46,Headphones,Electronics,3000,131,20330,Net Banking
+132,47,103,1,2025-07-23,Customer_47,Pune,19,Headphones,Electronics,3000,132,7174,UPI
+133,17,102,3,2025-07-26,Customer_17,Delhi,21,Phone,Electronics,25000,133,9578,Credit Card
+134,26,109,3,2025-07-09,Customer_26,Noida,27,Watch,Accessories,3500,134,41806,UPI
+135,24,106,3,2025-07-03,Customer_24,Pune,23,Shoes,Fashion,2500,135,39435,UPI
+136,46,104,3,2025-07-17,Customer_46,Delhi,27,Keyboard,Electronics,1500,136,25831,Net Banking
+137,19,102,2,2025-07-28,Customer_19,Mumbai,20,Phone,Electronics,25000,137,1800,Debit Card
+138,12,104,4,2025-07-08,Customer_12,Mumbai,21,Keyboard,Electronics,1500,138,38515,UPI
+139,26,106,1,2025-07-03,Customer_26,Noida,27,Shoes,Fashion,2500,139,14021,Net Banking
+140,11,107,3,2025-07-10,Customer_11,Pune,46,T-Shirt,Fashion,800,140,10513,Credit Card
+141,27,104,5,2025-07-22,Customer_27,Noida,36,Keyboard,Electronics,1500,141,25116,UPI
+142,13,102,3,2025-07-11,Customer_13,Noida,48,Phone,Electronics,25000,142,14147,Debit Card
+143,38,109,4,2025-07-07,Customer_38,Gurgaon,38,Watch,Accessories,3500,143,19124,UPI
+144,37,104,5,2025-07-11,Customer_37,Mumbai,42,Keyboard,Electronics,1500,144,26077,Net Banking
+145,4,102,2,2025-07-19,Customer_4,Mumbai,26,Phone,Electronics,25000,145,8451,Net Banking
+146,9,106,3,2025-07-27,Customer_9,Noida,38,Shoes,Fashion,2500,146,22390,UPI
+147,25,106,2,2025-07-01,Customer_25,Pune,41,Shoes,Fashion,2500,147,38744,Net Banking
+148,18,108,2,2025-07-27,Customer_18,Mumbai,18,Jeans,Fashion,1800,148,16383,Debit Card
+149,19,110,2,2025-07-03,Customer_19,Mumbai,20,Bag,Accessories,2200,149,11133,Net Banking
+150,26,109,3,2025-07-09,Customer_26,Noida,27,Watch,Accessories,3500,150,33369,UPI
+151,34,109,1,2025-07-13,Customer_34,Noida,25,Watch,Accessories,3500,151,1472,Debit Card
+152,32,108,2,2025-07-14,Customer_32,Mumbai,43,Jeans,Fashion,1800,152,14379,Debit Card
+153,6,103,2,2025-07-13,Customer_6,Mumbai,43,Headphones,Electronics,3000,153,26354,UPI
+154,44,109,2,2025-07-15,Customer_44,Noida,27,Watch,Accessories,3500,154,20051,Debit Card
+155,24,106,5,2025-07-05,Customer_24,Pune,23,Shoes,Fashion,2500,155,36040,Net Banking
+156,48,104,3,2025-07-27,Customer_48,Noida,33,Keyboard,Electronics,1500,156,10021,Debit Card
+157,12,105,2,2025-07-07,Customer_12,Mumbai,21,Mouse,Electronics,800,157,47713,Credit Card
+158,18,105,4,2025-07-26,Customer_18,Mumbai,18,Mouse,Electronics,800,158,33941,UPI
+159,19,108,1,2025-07-24,Customer_19,Mumbai,20,Jeans,Fashion,1800,159,11347,Debit Card
+160,23,109,1,2025-07-24,Customer_23,Pune,22,Watch,Accessories,3500,160,42977,Net Banking
+161,12,106,4,2025-07-05,Customer_12,Mumbai,21,Shoes,Fashion,2500,161,23576,Credit Card
+162,18,101,1,2025-07-06,Customer_18,Mumbai,18,Laptop,Electronics,50000,162,48340,Net Banking
+163,25,103,1,2025-07-20,Customer_25,Pune,41,Headphones,Electronics,3000,163,10628,Credit Card
+164,16,105,1,2025-07-12,Customer_16,Mumbai,49,Mouse,Electronics,800,164,9021,Net Banking
+165,17,105,1,2025-07-17,Customer_17,Delhi,21,Mouse,Electronics,800,165,41995,Credit Card
+166,37,108,4,2025-07-18,Customer_37,Mumbai,42,Jeans,Fashion,1800,166,39588,UPI
+167,46,104,1,2025-07-20,Customer_46,Delhi,27,Keyboard,Electronics,1500,167,23910,UPI
+168,24,105,5,2025-07-07,Customer_24,Pune,23,Mouse,Electronics,800,168,43148,Debit Card
+169,13,102,3,2025-07-17,Customer_13,Noida,48,Phone,Electronics,25000,169,45368,Credit Card
+170,22,109,2,2025-07-10,Customer_22,Noida,40,Watch,Accessories,3500,170,48767,UPI
+171,25,105,3,2025-07-13,Customer_25,Pune,41,Mouse,Electronics,800,171,9317,Net Banking
+172,45,103,5,2025-07-13,Customer_45,Gurgaon,41,Headphones,Electronics,3000,172,30088,Credit Card
+173,32,103,1,2025-07-27,Customer_32,Mumbai,43,Headphones,Electronics,3000,173,46505,UPI
+174,47,108,3,2025-07-11,Customer_47,Pune,19,Jeans,Fashion,1800,174,37229,UPI
+175,5,108,1,2025-07-19,Customer_5,Noida,37,Jeans,Fashion,1800,175,25566,UPI
+176,6,110,5,2025-07-11,Customer_6,Mumbai,43,Bag,Accessories,2200,176,45095,Net Banking
+177,50,103,2,2025-07-15,Customer_50,Delhi,36,Headphones,Electronics,3000,177,17295,UPI
+178,49,107,1,2025-07-02,Customer_49,Noida,35,T-Shirt,Fashion,800,178,47836,Debit Card
+179,39,108,1,2025-07-01,Customer_39,Noida,42,Jeans,Fashion,1800,179,699,Credit Card
+180,41,106,1,2025-07-02,Customer_41,Delhi,32,Shoes,Fashion,2500,180,41854,Net Banking
+181,16,104,4,2025-07-06,Customer_16,Mumbai,49,Keyboard,Electronics,1500,181,28224,Debit Card
+182,17,106,3,2025-07-22,Customer_17,Delhi,21,Shoes,Fashion,2500,182,25598,Debit Card
+183,29,109,2,2025-07-22,Customer_29,Noida,38,Watch,Accessories,3500,183,34574,Net Banking
+184,44,106,1,2025-07-25,Customer_44,Noida,27,Shoes,Fashion,2500,184,44045,Debit Card
+185,6,101,4,2025-07-05,Customer_6,Mumbai,43,Laptop,Electronics,50000,185,21337,Net Banking
+186,16,103,5,2025-07-12,Customer_16,Mumbai,49,Headphones,Electronics,3000,186,33203,Debit Card
+187,41,101,2,2025-07-01,Customer_41,Delhi,32,Laptop,Electronics,50000,187,35572,Debit Card
+188,13,107,3,2025-07-03,Customer_13,Noida,48,T-Shirt,Fashion,800,188,29717,Credit Card
+189,30,103,2,2025-07-01,Customer_30,Noida,37,Headphones,Electronics,3000,189,14401,Debit Card
+190,2,106,2,2025-07-09,Customer_2,Mumbai,42,Shoes,Fashion,2500,190,524,UPI
+191,8,103,5,2025-07-06,Customer_8,Gurgaon,39,Headphones,Electronics,3000,191,4557,UPI
+192,9,101,2,2025-07-27,Customer_9,Noida,38,Laptop,Electronics,50000,192,6287,UPI
+193,1,101,1,2025-07-02,Customer_1,Pune,39,Laptop,Electronics,50000,193,21908,Net Banking
+194,14,103,3,2025-07-06,Customer_14,Noida,33,Headphones,Electronics,3000,194,5116,Debit Card
+195,40,104,2,2025-07-06,Customer_40,Delhi,22,Keyboard,Electronics,1500,195,7757,Debit Card
+196,45,102,1,2025-07-15,Customer_45,Gurgaon,41,Phone,Electronics,25000,196,28603,UPI
+197,22,110,2,2025-07-05,Customer_22,Noida,40,Bag,Accessories,2200,197,40504,Net Banking
+198,20,109,1,2025-07-20,Customer_20,Delhi,38,Watch,Accessories,3500,198,17993,Debit Card
+199,43,102,4,2025-07-05,Customer_43,Gurgaon,32,Phone,Electronics,25000,199,30861,UPI
+200,31,107,5,2025-07-07,Customer_31,Gurgaon,28,T-Shirt,Fashion,800,200,4791,Net Banking

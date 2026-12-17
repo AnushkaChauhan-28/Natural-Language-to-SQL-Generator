@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+query_history.db
+app_backup.py
+appbackup.py
