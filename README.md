@@ -219,6 +219,21 @@ Try asking:
 - A read-only MySQL account is used for database access.
 - Sensitive configuration values are stored in environment variables.
 
+
+## 🖥️ Application Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. SQL Generator – Screenshot 1
+![SQL Generator 1](screenshots/sql_generator_1.png)
+
+### 3. SQL Generator – Screenshot 2
+![SQL Generator 2](screenshots/sql_generator_2.png)
+
+### 4. SQL Generator – Screenshot 3
+![SQL Generator 3](screenshots/sql_generator_3.png)
+
 ## 🔮 Future Improvements
 
 - Support for multiple database systems.
